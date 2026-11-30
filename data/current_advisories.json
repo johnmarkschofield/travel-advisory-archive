@@ -1,5 +1,13 @@
 [
   {
+    "country": "Japan",
+    "level": 1,
+    "full_title": "Japan - Level 1: Exercise Normal Precautions",
+    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html",
+    "filename_base": "japan",
+    "date": "Mon, 30 Nov 2026"
+  },
+  {
     "country": "Afghanistan",
     "level": 4,
     "full_title": "Afghanistan - Level 4: Do Not Travel",
@@ -1574,14 +1582,6 @@
     "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.vut.html",
     "filename_base": "vanuatu",
     "date": "Thu, 22 May 2025"
-  },
-  {
-    "country": "Japan",
-    "level": 1,
-    "full_title": "Japan - Level 1: Exercise Normal Precautions",
-    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html",
-    "filename_base": "japan",
-    "date": "Thu, 15 May 2025"
   },
   {
     "country": "Germany",

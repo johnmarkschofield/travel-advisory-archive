@@ -1,6 +1,6 @@
 # 🌍 US State Department Travel Advisories Archive
 
-**Last Updated:** 2026-11-29 16:37 UTC
+**Last Updated:** 2026-11-30 20:38 UTC
 **Total Countries Tracked:** 218
 
 This repository automatically archives travel advisories from the [US State Department](https://travel.state.gov/).
@@ -50,7 +50,7 @@ Click on a country to view the full archived text of the advisory.
 | **Hungary** | Wed, 15 Apr 2026 | [📄 View Advisory](advisories/hungary.md) |
 | **Iceland** | Tue, 05 May 2026 | [📄 View Advisory](advisories/iceland.md) |
 | **Ireland** | Fri, 20 Mar 2026 | [📄 View Advisory](advisories/ireland.md) |
-| **Japan** | Thu, 15 May 2025 | [📄 View Advisory](advisories/japan.md) |
+| **Japan** | Mon, 30 Nov 2026 | [📄 View Advisory](advisories/japan.md) |
 | **Kazakhstan** | Tue, 18 Aug 2026 | [📄 View Advisory](advisories/kazakhstan.md) |
 | **Kiribati** | Mon, 02 Dec 2024 | [📄 View Advisory](advisories/kiribati.md) |
 | **Latvia** | Wed, 01 Apr 2026 | [📄 View Advisory](advisories/latvia.md) |
