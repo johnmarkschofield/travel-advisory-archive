@@ -1,30 +1,28 @@
 # Djibouti
 
 **Level 2 Advisory**
-**Date:** Thu, 06 Mar 2025
+**Date:** Tue, 01 Dec 2026
 **Source:** [State.gov Link](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dji.html)
 
 ---
 
 Exercise increased caution
 
-in **Djibouti** due to **terrorism**. Some areas have increased risk. Read the entire Travel Advisory.
+in **Djibouti** due to **terrorism** and **armed conflict**. Some areas have increased risk. Read the entire Travel Advisory.
 
-**Terrorists** may attack with little or no warning. Terrorists target public areas including:
+##### **Unrest**
 
-  * Tourist locations
-  * Transportation centers (airports)
-  * Government buildings
-  * Markets and shopping malls
-  * Hotels, clubs, and restaurants
-  * Places of worship and schools
-  * Parks and public areas
-  * Major sporting and cultural events
-  * Hospitals
-  * Read the [Travel Guidance](/en/international-travel/travel-advisories/djibouti.html#requirements "Travel guidance for Djibouti") for more information on travel to Djibouti.
+Increased regional tensions have required U.S. government employees working in Djibouti to take shelter on short notice. 
+
+  * The security situation may worsen without warning.
 
 
 
-**Reconsider travel** to areas **bordering Eritrea** due to **border tensions**.  
+##### **Terrorism**
 
+There is risk of terrorist violence, including terrorist attacks and other activity in Djibouti. Visit the U.S. Department of State’s [country reports on terrorism](https://www.state.gov/country-reports-on-terrorism/ "country reports on terrorism") to learn more.
+
+Review our _[Travel Guidance for Djibouti](https://travel.state.gov/en/international-travel/travel-advisories/djibouti.html#requirements "Travel guidance for Djibouti")_ to learn how to prepare for a safe trip.
+
+**Reconsider travel** to areas within **10 miles of the Eritrean border** in the **Tadjoura** and **Obock regions** due to **Djiboutian government travel restrictions.**
 

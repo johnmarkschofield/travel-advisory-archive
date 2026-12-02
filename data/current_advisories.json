@@ -1,5 +1,53 @@
 [
   {
+    "country": "Zimbabwe",
+    "level": 2,
+    "full_title": "Zimbabwe - Level 2: Exercise Increased Caution",
+    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zwe.html",
+    "filename_base": "zimbabwe",
+    "date": "Tue, 01 Dec 2026"
+  },
+  {
+    "country": "Djibouti",
+    "level": 2,
+    "full_title": "Djibouti - Level 2: Exercise Increased Caution",
+    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dji.html",
+    "filename_base": "djibouti",
+    "date": "Tue, 01 Dec 2026"
+  },
+  {
+    "country": "Guatemala",
+    "level": 3,
+    "full_title": "Guatemala - Level 3: Reconsider Travel",
+    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gtm.html",
+    "filename_base": "guatemala",
+    "date": "Tue, 01 Dec 2026"
+  },
+  {
+    "country": "Haiti",
+    "level": 4,
+    "full_title": "Haiti - Level 4: Do Not Travel",
+    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hti.html",
+    "filename_base": "haiti",
+    "date": "Tue, 01 Dec 2026"
+  },
+  {
+    "country": "Bermuda",
+    "level": 1,
+    "full_title": "Bermuda - Level 1: Exercise Normal Precautions",
+    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bmu.html",
+    "filename_base": "bermuda",
+    "date": "Tue, 01 Dec 2026"
+  },
+  {
+    "country": "Eritrea",
+    "level": 2,
+    "full_title": "Eritrea - Level 2: Exercise Increased Caution",
+    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.eri.html",
+    "filename_base": "eritrea",
+    "date": "Tue, 01 Dec 2026"
+  },
+  {
     "country": "Japan",
     "level": 1,
     "full_title": "Japan - Level 1: Exercise Normal Precautions",
@@ -672,14 +720,6 @@
     "date": "Fri, 10 Jul 2026"
   },
   {
-    "country": "Haiti",
-    "level": 4,
-    "full_title": "Haiti - Level 4: Do Not Travel",
-    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hti.html",
-    "filename_base": "haiti",
-    "date": "Fri, 10 Jul 2026"
-  },
-  {
     "country": "Malta",
     "level": 1,
     "full_title": "Malta - Level 1: Exercise Normal Precautions",
@@ -1160,14 +1200,6 @@
     "date": "Fri, 10 Apr 2026"
   },
   {
-    "country": "Bermuda",
-    "level": 1,
-    "full_title": "Bermuda - Level 1: Exercise Normal Precautions",
-    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bmu.html",
-    "filename_base": "bermuda",
-    "date": "Fri, 10 Apr 2026"
-  },
-  {
     "country": "Luxembourg",
     "level": 1,
     "full_title": "Luxembourg - Level 1: Exercise Normal Precautions",
@@ -1230,14 +1262,6 @@
     "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.fin.html",
     "filename_base": "finland",
     "date": "Fri, 13 Mar 2026"
-  },
-  {
-    "country": "Guatemala",
-    "level": 3,
-    "full_title": "Guatemala - Level 3: Reconsider Travel",
-    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gtm.html",
-    "filename_base": "guatemala",
-    "date": "Thu, 12 Mar 2026"
   },
   {
     "country": "Belize",
@@ -1640,14 +1664,6 @@
     "date": "Thu, 13 Mar 2025"
   },
   {
-    "country": "Djibouti",
-    "level": 2,
-    "full_title": "Djibouti - Level 2: Exercise Increased Caution",
-    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dji.html",
-    "filename_base": "djibouti",
-    "date": "Thu, 06 Mar 2025"
-  },
-  {
     "country": "Tonga",
     "level": 1,
     "full_title": "Tonga - Level 1: Exercise Normal Precautions",
@@ -1726,21 +1742,5 @@
     "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zmb.html",
     "filename_base": "zambia",
     "date": "Mon, 31 Jul 2023"
-  },
-  {
-    "country": "Eritrea",
-    "level": 2,
-    "full_title": "Eritrea - Level 2: Exercise Increased Caution",
-    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.eri.html",
-    "filename_base": "eritrea",
-    "date": "Mon, 31 Jul 2023"
-  },
-  {
-    "country": "Zimbabwe",
-    "level": 2,
-    "full_title": "Zimbabwe - Level 2: Exercise Increased Caution",
-    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zwe.html",
-    "filename_base": "zimbabwe",
-    "date": "Tue, 27 Jun 2023"
   }
 ]

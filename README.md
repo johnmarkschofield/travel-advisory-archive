@@ -1,6 +1,6 @@
 # 🌍 US State Department Travel Advisories Archive
 
-**Last Updated:** 2026-11-30 20:38 UTC
+**Last Updated:** 2026-12-02 05:12 UTC
 **Total Countries Tracked:** 218
 
 This repository automatically archives travel advisories from the [US State Department](https://travel.state.gov/).
@@ -21,7 +21,7 @@ Click on a country to view the full archived text of the advisory.
 | **Australia** | Tue, 18 Aug 2026 | [📄 View Advisory](advisories/australia.md) |
 | **Austria** | Fri, 21 Aug 2026 | [📄 View Advisory](advisories/austria.md) |
 | **Barbados** | Fri, 10 Apr 2026 | [📄 View Advisory](advisories/barbados.md) |
-| **Bermuda** | Fri, 10 Apr 2026 | [📄 View Advisory](advisories/bermuda.md) |
+| **Bermuda** | Tue, 01 Dec 2026 | [📄 View Advisory](advisories/bermuda.md) |
 | **Bhutan** | Fri, 04 Sep 2026 | [📄 View Advisory](advisories/bhutan.md) |
 | **Bonaire** | Thu, 20 Aug 2026 | [📄 View Advisory](advisories/bonaire.md) |
 | **British Virgin Islands** | Fri, 22 May 2026 | [📄 View Advisory](advisories/british_virgin_islands.md) |
@@ -126,12 +126,12 @@ Click on a country to view the full archived text of the advisory.
 | **Cuba** | Wed, 07 May 2025 | [📄 View Advisory](advisories/cuba.md) |
 | **Côte d’Ivoire** | Wed, 18 Feb 2026 | [📄 View Advisory](advisories/cte_divoire.md) |
 | **Denmark** | Mon, 23 Nov 2026 | [📄 View Advisory](advisories/denmark.md) |
-| **Djibouti** | Thu, 06 Mar 2025 | [📄 View Advisory](advisories/djibouti.md) |
+| **Djibouti** | Tue, 01 Dec 2026 | [📄 View Advisory](advisories/djibouti.md) |
 | **Dominican Republic** | Thu, 12 Jun 2025 | [📄 View Advisory](advisories/dominican_republic.md) |
 | **Ecuador** | Tue, 18 Aug 2026 | [📄 View Advisory](advisories/ecuador.md) |
 | **Egypt** | Tue, 24 Nov 2026 | [📄 View Advisory](advisories/egypt.md) |
 | **Equatorial Guinea** | Tue, 07 Oct 2025 | [📄 View Advisory](advisories/equatorial_guinea.md) |
-| **Eritrea** | Mon, 31 Jul 2023 | [📄 View Advisory](advisories/eritrea.md) |
+| **Eritrea** | Tue, 01 Dec 2026 | [📄 View Advisory](advisories/eritrea.md) |
 | **Eswatini** | Fri, 10 Jul 2026 | [📄 View Advisory](advisories/eswatini.md) |
 | **France** | Wed, 21 Oct 2026 | [📄 View Advisory](advisories/france.md) |
 | **Gabon** | Mon, 30 Mar 2026 | [📄 View Advisory](advisories/gabon.md) |
@@ -185,7 +185,7 @@ Click on a country to view the full archived text of the advisory.
 | **Turks and Caicos Islands** | Tue, 07 Jul 2026 | [📄 View Advisory](advisories/turks_and_caicos_islands.md) |
 | **United Kingdom** | Wed, 09 Sep 2026 | [📄 View Advisory](advisories/united_kingdom.md) |
 | **Uruguay** | Tue, 28 Jul 2026 | [📄 View Advisory](advisories/uruguay.md) |
-| **Zimbabwe** | Tue, 27 Jun 2023 | [📄 View Advisory](advisories/zimbabwe.md) |
+| **Zimbabwe** | Tue, 01 Dec 2026 | [📄 View Advisory](advisories/zimbabwe.md) |
 
 ## 🟠 Level 3: Reconsider Travel
 *Total: 27 countries*
@@ -197,7 +197,7 @@ Click on a country to view the full archived text of the advisory.
 | **Burundi** | Tue, 29 Apr 2025 | [📄 View Advisory](advisories/burundi.md) |
 | **Colombia** | Tue, 31 Mar 2026 | [📄 View Advisory](advisories/colombia.md) |
 | **Ethiopia** | Thu, 27 Aug 2026 | [📄 View Advisory](advisories/ethiopia.md) |
-| **Guatemala** | Thu, 12 Mar 2026 | [📄 View Advisory](advisories/guatemala.md) |
+| **Guatemala** | Tue, 01 Dec 2026 | [📄 View Advisory](advisories/guatemala.md) |
 | **Guinea** | Thu, 11 Dec 2025 | [📄 View Advisory](advisories/guinea.md) |
 | **Guyana** | Wed, 26 Aug 2026 | [📄 View Advisory](advisories/guyana.md) |
 | **Honduras** | Tue, 25 Aug 2026 | [📄 View Advisory](advisories/honduras.md) |
@@ -233,7 +233,7 @@ Click on a country to view the full archived text of the advisory.
 | **Chad** | Tue, 28 Apr 2026 | [📄 View Advisory](advisories/chad.md) |
 | **Democratic Republic of the Congo** | Wed, 15 Jul 2026 | [📄 View Advisory](advisories/democratic_republic_of_the_congo.md) |
 | **Gaza** | Wed, 26 Aug 2026 | [📄 View Advisory](advisories/gaza.md) |
-| **Haiti** | Fri, 10 Jul 2026 | [📄 View Advisory](advisories/haiti.md) |
+| **Haiti** | Tue, 01 Dec 2026 | [📄 View Advisory](advisories/haiti.md) |
 | **Iran** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/iran.md) |
 | **Iraq** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/iraq.md) |
 | **Lebanon** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/lebanon.md) |
