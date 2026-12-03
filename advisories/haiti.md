@@ -47,7 +47,7 @@ Kidnapping is widespread. U.S. citizen victims of kidnapping have been hurt or k
 Terrorist violence, including attacks on citizens and other violent gang activity, happens frequently in Haiti.
 
   * Some Haitian gangs are designated by the U.S. Department of State as foreign terrorist organizations.
-  * Visit the U.S. Department of State’s [country reports on terrorism](https://www.state.gov/country-reports-on-terrorism/) to learn more. 
+  * Visit the U.S. Department of State’s [country reports on terrorism](https://www.state.gov/country-reports-on-terrorism/ "country reports on terrorism") to learn more. 
 
 
 
@@ -70,7 +70,7 @@ Hospitals and clinics in Haiti have limited trained staff and lack basic resourc
 
 
 
-##### Natural Disasters
+##### **Natural Disasters**
 
-Haiti regularly experiences hurricanes and earthquakes.  Review our information on [Weather and Natural Disasters](https://travel.state.gov/en/international-travel/travel-advisories/haiti.html#weather) in Haiti.
+Haiti regularly experiences hurricanes and earthquakes.  Review our information on [Weather and Natural Disasters](https://travel.state.gov/en/international-travel/travel-advisories/haiti.html#weather "Weather and Natural Disasters") in Haiti.
 

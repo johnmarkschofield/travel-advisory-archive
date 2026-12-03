@@ -12,7 +12,7 @@ due to **crime** ,**wrongful detention** , **health** , **kidnapping** , **natur
 
 Do not travel to Afghanistan for any reason.
 
-  * We urge American citizens in Afghanistan to leave immediately. The U.S. Embassy in Kabul suspended operations in 2021. The U.S. government cannot provide routine or emergency consular services to U.S. citizens in Afghanistan.
+  * We urge U.S. citizens in Afghanistan to leave immediately. The U.S. Embassy in Kabul suspended operations in 2021. The U.S. government cannot provide routine or emergency consular services to U.S. citizens in Afghanistan.
   * The United States does not have diplomatic relations with the Taliban.
   * The Taliban actively surveil and monitor travelers and resident foreign nationals, including dual nationals.
   * U.S.-Afghan dual nationals and U.S. citizens linked to NGOs and the media face higher risks of surveillance. 

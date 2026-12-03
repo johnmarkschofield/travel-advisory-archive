@@ -1,6 +1,6 @@
 # 🌍 US State Department Travel Advisories Archive
 
-**Last Updated:** 2026-12-02 05:12 UTC
+**Last Updated:** 2026-12-03 09:36 UTC
 **Total Countries Tracked:** 218
 
 This repository automatically archives travel advisories from the [US State Department](https://travel.state.gov/).
@@ -15,7 +15,7 @@ Click on a country to view the full archived text of the advisory.
 | :--- | :--- | :--- |
 | **Andorra** | Thu, 21 May 2026 | [📄 View Advisory](advisories/andorra.md) |
 | **Anguilla** | Fri, 22 May 2026 | [📄 View Advisory](advisories/anguilla.md) |
-| **Antigua and Barbuda** | Wed, 20 May 2026 | [📄 View Advisory](advisories/antigua_and_barbuda.md) |
+| **Antigua and Barbuda** | Wed, 02 Dec 2026 | [📄 View Advisory](advisories/antigua_and_barbuda.md) |
 | **Argentina** | Fri, 10 Jul 2026 | [📄 View Advisory](advisories/argentina.md) |
 | **Aruba** | Thu, 20 Aug 2026 | [📄 View Advisory](advisories/aruba.md) |
 | **Australia** | Tue, 18 Aug 2026 | [📄 View Advisory](advisories/australia.md) |
