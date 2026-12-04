@@ -1,0 +1,15 @@
+{
+    "include": [
+        "*.py"
+    ],
+    "exclude": [
+        "**/.git",
+        "**/.worktrees",
+        "**/__pycache__",
+        "**/.venv",
+        "**/venv",
+        "**/.python",
+        "**/node_modules"
+    ],
+    "typeCheckingMode": "basic"
+}
