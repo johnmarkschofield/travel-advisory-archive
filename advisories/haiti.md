@@ -20,7 +20,9 @@ Due to safety risks, family members cannot join U.S. government employees who wo
 
 ##### **Air travel**
 
-The Federal Aviation Administration (FAA) issued a Notice to Airmen (NOTAM) that prohibits U.S. air carrier flights to Port-au-Prince due to ongoing instability. For more information, U.S. citizens should consult the [Federal Aviation Administration’s Prohibitions, Restrictions and Notices](https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/haiti-travel-advisory.html#ExternalPopup).
+**U.S. commercial flights are not currently operating to or from Port-au-Prince.  **
+
+The Federal Aviation Administration (FAA) issued a Notice to Airmen (NOTAM) that prohibits U.S. air carrier flights to Port-au-Prince due to ongoing instability. For more information, U.S. citizens should consult the [Federal Aviation Administration’s Prohibitions, Restrictions and Notices](https://www.faa.gov/air_traffic/publications/us_restrictions).
 
 ##### **Crime**
 
