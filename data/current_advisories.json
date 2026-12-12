@@ -1,5 +1,21 @@
 [
   {
+    "country": "Oman",
+    "level": 3,
+    "full_title": "Oman - Level 3: Reconsider Travel",
+    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html",
+    "filename_base": "oman",
+    "date": "Fri, 11 Dec 2026"
+  },
+  {
+    "country": "Barbados",
+    "level": 2,
+    "full_title": "Barbados - Level 2: Exercise Increased Caution",
+    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html",
+    "filename_base": "barbados",
+    "date": "Fri, 11 Dec 2026"
+  },
+  {
     "country": "Antigua and Barbuda",
     "level": 1,
     "full_title": "Antigua and Barbuda - Level 1: Exercise Normal Precautions",
@@ -141,14 +157,6 @@
     "full_title": "Lebanon - Level 4: Do Not Travel",
     "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lbn.html",
     "filename_base": "lebanon",
-    "date": "Fri, 23 Oct 2026"
-  },
-  {
-    "country": "Oman",
-    "level": 3,
-    "full_title": "Oman - Level 3: Reconsider Travel",
-    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html",
-    "filename_base": "oman",
     "date": "Fri, 23 Oct 2026"
   },
   {
@@ -1190,14 +1198,6 @@
     "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tto.html",
     "filename_base": "trinidad_and_tobago",
     "date": "Mon, 13 Apr 2026"
-  },
-  {
-    "country": "Barbados",
-    "level": 1,
-    "full_title": "Barbados - Level 1: Exercise Normal Precautions",
-    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html",
-    "filename_base": "barbados",
-    "date": "Fri, 10 Apr 2026"
   },
   {
     "country": "Luxembourg",

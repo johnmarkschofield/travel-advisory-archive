@@ -1,6 +1,6 @@
 # 🌍 US State Department Travel Advisories Archive
 
-**Last Updated:** 2026-12-11 00:52 UTC
+**Last Updated:** 2026-12-12 00:58 UTC
 **Total Countries Tracked:** 218
 
 This repository automatically archives travel advisories from the [US State Department](https://travel.state.gov/).
@@ -9,7 +9,7 @@ Click on a country to view the full archived text of the advisory.
 ---
 
 ## 🟢 Level 1: Exercise Normal Precautions
-*Total: 85 countries*
+*Total: 84 countries*
 
 | Country | Date Issued | Local Archive |
 | :--- | :--- | :--- |
@@ -20,7 +20,6 @@ Click on a country to view the full archived text of the advisory.
 | **Aruba** | Thu, 20 Aug 2026 | [📄 View Advisory](advisories/aruba.md) |
 | **Australia** | Tue, 18 Aug 2026 | [📄 View Advisory](advisories/australia.md) |
 | **Austria** | Fri, 21 Aug 2026 | [📄 View Advisory](advisories/austria.md) |
-| **Barbados** | Fri, 10 Apr 2026 | [📄 View Advisory](advisories/barbados.md) |
 | **Bermuda** | Tue, 01 Dec 2026 | [📄 View Advisory](advisories/bermuda.md) |
 | **Bhutan** | Fri, 04 Sep 2026 | [📄 View Advisory](advisories/bhutan.md) |
 | **Bonaire** | Thu, 20 Aug 2026 | [📄 View Advisory](advisories/bonaire.md) |
@@ -100,7 +99,7 @@ Click on a country to view the full archived text of the advisory.
 | **Zambia** | Mon, 31 Jul 2023 | [📄 View Advisory](advisories/zambia.md) |
 
 ## 🟡 Level 2: Exercise Increased Caution
-*Total: 82 countries*
+*Total: 83 countries*
 
 | Country | Date Issued | Local Archive |
 | :--- | :--- | :--- |
@@ -110,6 +109,7 @@ Click on a country to view the full archived text of the advisory.
 | **Antarctica** | Tue, 23 Sep 2025 | [📄 View Advisory](advisories/antarctica.md) |
 | **Armenia** | Fri, 05 Sep 2025 | [📄 View Advisory](advisories/armenia.md) |
 | **Bangladesh** | Thu, 30 Jul 2026 | [📄 View Advisory](advisories/bangladesh.md) |
+| **Barbados** | Fri, 11 Dec 2026 | [📄 View Advisory](advisories/barbados.md) |
 | **Belgium** | Thu, 23 Jul 2026 | [📄 View Advisory](advisories/belgium.md) |
 | **Belize** | Thu, 12 Mar 2026 | [📄 View Advisory](advisories/belize.md) |
 | **Benin** | Wed, 07 Jan 2026 | [📄 View Advisory](advisories/benin.md) |
@@ -209,7 +209,7 @@ Click on a country to view the full archived text of the advisory.
 | **Mauritania** | Tue, 18 Aug 2026 | [📄 View Advisory](advisories/mauritania.md) |
 | **Nicaragua** | Thu, 14 May 2026 | [📄 View Advisory](advisories/nicaragua.md) |
 | **Nigeria** | Fri, 12 Jun 2026 | [📄 View Advisory](advisories/nigeria.md) |
-| **Oman** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/oman.md) |
+| **Oman** | Fri, 11 Dec 2026 | [📄 View Advisory](advisories/oman.md) |
 | **Pakistan** | Tue, 16 Jun 2026 | [📄 View Advisory](advisories/pakistan.md) |
 | **Papua New Guinea** | Tue, 29 Apr 2025 | [📄 View Advisory](advisories/papua_new_guinea.md) |
 | **Qatar** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/qatar.md) |
