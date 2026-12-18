@@ -1,56 +1,48 @@
 # Trinidad and Tobago
 
-**Level 3 Advisory**
-**Date:** Mon, 13 Apr 2026
+**Level 2 Advisory**
+**Date:** Fri, 18 Dec 2026
 **Source:** [State.gov Link](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tto.html)
 
 ---
 
-Reconsider travel
+Exercise increased caution
 
-in **Trinidad and Tobago** due to **crime** , **health** , and **terrorism**. Some areas have an increased risk. Read the entire Travel Advisory.
+in **Trinidad and Tobago** due to **crime** and **terrorism**. Some areas have increased risk. Read the entire Travel Advisory.
 
-State of Emergency
+Violent crime in Trinidad and Tobago has dropped since 2024 due to the country’s security efforts. Crime remains a challenge throughout the country, especially in the capital, Port of Spain. U.S. Embassy personnel are not allowed to travel to many parts of the capital city. Crime rates are lower in Tobago than in Trinidad.
 
-On March 2, 2026, the Government of Trinidad and Tobago (GOTT) declared a new nationwide State of Emergency (SOE). This is due to a spike in violent criminal activity that could threaten public safety.
+**Do not travel for any reason to the areas in Port of Spain that are restricted for U.S. government employees.**
 
-During the SOE, the GOTT has imposed the following measures:
-
-  * The Trinidad and Tobago Police Service can:
-    * Arrest people on suspicion of involvement in illegal activities.
-    * Search and enter public and private properties as needed.
-  * Bail is suspended for those suspected of committing a crime.
-  * Members of the Defense Force are following similar regulations as the local police.
-  * There are currently no curfews or restrictions on public gatherings.
-  * The GOTT will monitor the SOE daily. Restrictions may change with little or no notice.
-
-
-
-Although violent crime in Trinidad and Tobago has dropped greatly since 2024 due to security efforts started during the previous state of emergencies, crime remains a challenge throughout the country. Crime rates are lower in Tobago than in Trinidad.
+##### U.S. government employee travel restrictions
 
 Due to crime risks, U.S. government employees working in Trinidad and Tobago are not allowed to travel to the following areas in Port of Spain:
 
   * At any time:
-    * Laventille
-    * The southern end of Charlotte Street between Oxford Street and Park Street (past the General Hospital)
-    * Piccadilly Street
+    * Beetham
     * Besson Street
-    * Beetham, Sea Lots, Cocorite, and the interior of Queens’ Park Savannah
+    * The southern end of Charlotte Street between Oxford Street and Park Street (past the General Hospital)
+    * Cocorite
+    * Laventille
+    * Piccadilly Street
+    * Powder Magazine Road
+    * The interior of Queen’s Park Savannah
+    * Sea Lots
   * At night:
-    * Port of Spain Beaches
-    * Downtown Port of Spain
+    * Downtown Port of Spain (exception is MovieTowne Mall)
     * Fort George
+    * Port of Spain beaches
     * Queen’s Park Savannah
 
 
 
-There is risk of terrorist violence, including terrorist attacks and other activity in Trinidad and Tobago. Visit the U.S. Department of State’s [Country Reports on Terrorism](https://www.state.gov/reports/country-reports-on-terrorism-2023/trinidad-and-tobago/ "Country Reports on Terrorism") to learn more.
+U.S. citizens in Trinidad and Tobago are advised to take similar precautions.
 
-Risks in specific areas
+##### Terrorism
 
-Exercise increased caution due to limited health care in rural areas on both Trinidad and Tobago. Medical services for routine and emergency procedures in those areas are limited.
+There is risk of terrorist violence, including terrorist attacks and other activity in Trinidad and Tobago. Visit the U.S. Department of State’s [Country Reports on Terrorism](https://www.state.gov/reports/country-reports-on-terrorism-2023/trinidad-and-tobago/) to learn more.
 
-  * Read the [Health section](/en/international-travel/travel-advisories/trinidad-and-tobago.html#health "Trinidad and Tobago Health") of the Travel Guidance on this page for more information.
+##### Weather and natural disasters
 
-
+Trinidad and Tobago is outside the main Atlantic hurricane belt and rarely experiences hurricanes. However, the islands can still experience tropical storms, landslides, mudslides, and earthquakes. Review our information on [Weather and Natural Disasters in Trinidad and Tobago](https://travel.state.gov/en/international-travel/travel-advisories/trinidad-and-tobago.html#weather).
 

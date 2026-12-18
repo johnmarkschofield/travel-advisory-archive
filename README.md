@@ -1,6 +1,6 @@
 # 🌍 US State Department Travel Advisories Archive
 
-**Last Updated:** 2026-12-17 14:45 UTC
+**Last Updated:** 2026-12-18 14:30 UTC
 **Total Countries Tracked:** 218
 
 This repository automatically archives travel advisories from the [US State Department](https://travel.state.gov/).
@@ -99,7 +99,7 @@ Click on a country to view the full archived text of the advisory.
 | **Zambia** | Mon, 31 Jul 2023 | [📄 View Advisory](advisories/zambia.md) |
 
 ## 🟡 Level 2: Exercise Increased Caution
-*Total: 83 countries*
+*Total: 84 countries*
 
 | Country | Date Issued | Local Archive |
 | :--- | :--- | :--- |
@@ -180,6 +180,7 @@ Click on a country to view the full archived text of the advisory.
 | **The Gambia** | Fri, 16 Jan 2026 | [📄 View Advisory](advisories/the_gambia.md) |
 | **Timor** | Thu, 21 May 2026 | [📄 View Advisory](advisories/timor.md) |
 | **Togo** | Mon, 09 Mar 2026 | [📄 View Advisory](advisories/togo.md) |
+| **Trinidad and Tobago** | Fri, 18 Dec 2026 | [📄 View Advisory](advisories/trinidad_and_tobago.md) |
 | **Tunisia** | Thu, 21 May 2026 | [📄 View Advisory](advisories/tunisia.md) |
 | **Turkey** | Tue, 09 Jun 2026 | [📄 View Advisory](advisories/turkey.md) |
 | **Turks and Caicos Islands** | Tue, 07 Jul 2026 | [📄 View Advisory](advisories/turks_and_caicos_islands.md) |
@@ -188,7 +189,7 @@ Click on a country to view the full archived text of the advisory.
 | **Zimbabwe** | Tue, 01 Dec 2026 | [📄 View Advisory](advisories/zimbabwe.md) |
 
 ## 🟠 Level 3: Reconsider Travel
-*Total: 27 countries*
+*Total: 26 countries*
 
 | Country | Date Issued | Local Archive |
 | :--- | :--- | :--- |
@@ -216,7 +217,6 @@ Click on a country to view the full archived text of the advisory.
 | **Rwanda** | Thu, 04 Jun 2026 | [📄 View Advisory](advisories/rwanda.md) |
 | **Saudi Arabia** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/saudi_arabia.md) |
 | **The West Bank** | Wed, 26 Aug 2026 | [📄 View Advisory](advisories/the_west_bank.md) |
-| **Trinidad and Tobago** | Mon, 13 Apr 2026 | [📄 View Advisory](advisories/trinidad_and_tobago.md) |
 | **United Arab Emirates** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/united_arab_emirates.md) |
 | **Venezuela** | Sat, 27 Jun 2026 | [📄 View Advisory](advisories/venezuela.md) |
 

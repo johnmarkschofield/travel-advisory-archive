@@ -1,5 +1,13 @@
 [
   {
+    "country": "Trinidad and Tobago",
+    "level": 2,
+    "full_title": "Trinidad and Tobago - Level 2: Exercise Increased Caution",
+    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tto.html",
+    "filename_base": "trinidad_and_tobago",
+    "date": "Fri, 18 Dec 2026"
+  },
+  {
     "country": "Oman",
     "level": 3,
     "full_title": "Oman - Level 3: Reconsider Travel",
@@ -1190,14 +1198,6 @@
     "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hun.html",
     "filename_base": "hungary",
     "date": "Wed, 15 Apr 2026"
-  },
-  {
-    "country": "Trinidad and Tobago",
-    "level": 3,
-    "full_title": "Trinidad and Tobago - Level 3: Reconsider Travel",
-    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tto.html",
-    "filename_base": "trinidad_and_tobago",
-    "date": "Mon, 13 Apr 2026"
   },
   {
     "country": "Luxembourg",
