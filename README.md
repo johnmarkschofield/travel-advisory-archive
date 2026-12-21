@@ -1,6 +1,6 @@
 # 🌍 US State Department Travel Advisories Archive
 
-**Last Updated:** 2026-12-20 13:56 UTC
+**Last Updated:** 2026-12-21 17:24 UTC
 **Total Countries Tracked:** 218
 
 This repository automatically archives travel advisories from the [US State Department](https://travel.state.gov/).
@@ -217,7 +217,7 @@ Click on a country to view the full archived text of the advisory.
 | **Rwanda** | Thu, 04 Jun 2026 | [📄 View Advisory](advisories/rwanda.md) |
 | **Saudi Arabia** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/saudi_arabia.md) |
 | **The West Bank** | Wed, 26 Aug 2026 | [📄 View Advisory](advisories/the_west_bank.md) |
-| **United Arab Emirates** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/united_arab_emirates.md) |
+| **United Arab Emirates** | Mon, 21 Dec 2026 | [📄 View Advisory](advisories/united_arab_emirates.md) |
 | **Venezuela** | Sat, 27 Jun 2026 | [📄 View Advisory](advisories/venezuela.md) |
 
 ## 🔴 Level 4: Do Not Travel
