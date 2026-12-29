@@ -1,26 +1,58 @@
 # Cuba
 
-**Level 2 Advisory**
-**Date:** Wed, 07 May 2025
+**Level 3 Advisory**
+**Date:** Mon, 28 Dec 2026
 **Source:** [State.gov Link](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cub.html)
 
 ---
 
-Exercise increased caution
+Reconsider travel
 
-in **Cuba** due to **crime** and **unreliable electrical power**.
+to **Cuba** due to **unrest** , **crime** , **unreliable electric power** , and the **U.S. prohibition on U.S. citizen travel to, from, or within Cuba for tourist activities**. 
 
-Petty crime is a risk for travelers in Cuba. This includes pick pocketing, purse snatchings, and car break-ins. Violent crime, including armed robbery and homicide, is also on the rise in Cuba.
+##### U.S. government employee travel restrictions 
 
-U.S. law and regulation prohibit travel to, from, or within Cuba for tourist activities. OFAC regulates travel to, from, and within Cuba by persons subject to U.S. jurisdiction, defined to include, among other things, all U.S. citizens or residents (wherever located) and anyone in the United States, regardless of their citizenship and nationality. Failure by a person subject to U.S. jurisdiction to act consistently with the regulations may result in penalties and criminal prosecution. Travel to Cuba without an OFAC license is illegal.
+  * U.S. government employees working in Cuba are not allowed to travel outside of Havana without special permission from the Government of Cuba. This severely limits the U.S. embassy's ability to help U.S. citizens in Cuba during emergencies. 
+  * Since 2017, the Department of State has not permitted U.S. government employees’ children under the age of 18 to live with their parent in Cuba due to health and safety risks.  
 
-Cuba's electrical supply is unreliable. Since October 2024, there have been several prolonged nationwide power outages. Scheduled and unscheduled power cuts lasting up to 12 hours occur daily in Havana, and even longer outside the capital. Some large businesses, hotels, hospitals, and institutions use generators during power outages. However, they may have trouble keeping the generators running during a long outage due to the inconsistent and scarce availability of fuel.
 
-U.S. citizens in Cuba or those planning to visit should check local news often to stay up to date. In Cuba, peaceful assembly and freedom of speech are not protected rights. U.S. citizens should avoid protests or demonstrations.
 
-U.S. Embassy employees must follow a special notification process with the Government of Cuba to travel outside of Havana. This process can impact the embassy's ability to help U.S. citizens in Cuba during emergencies.
+#####  Crime
 
-If a person subject to U.S. jurisdiction travels to Cuba consistent with 1 of the [12 travel categories](https://www.ecfr.gov/current/title-31/subtitle-B/chapter-V/part-515/subpart-E/section-515.560) authorized by a general OFAC license, the person would not need to apply for a specific OFAC license for the travel transactions. For non-tourist travel that is not otherwise covered by a general license, a person subject to U.S. jurisdiction must seek a specific license from OFAC to authorize the travel. For travel questions, check [31 C.F.R. 515.560](https://www.ecfr.gov/current/title-31/subtitle-B/chapter-V/part-515/subpart-E/section-515.560) and [OFAC’s Frequently Asked Questions](https://ofac.treasury.gov/sanctions-programs-and-country-information/cuba-sanctions).
+  * Petty crime is common, especially in popular tourist locations. Stay aware of your surroundings. This includes pick pocketing, purse snatchings, and car break-ins.  
+  * Violent crime, including armed robbery and homicide, also occurs in Cuba. 
 
-Review the travel guidance section for additional information on travel to Cuba.
+
+
+#####  Unrest
+
+  * Demonstrations may occur with little notice. Demonstrations may disrupt essential services. 
+  * Protests or demonstrations may target Americans. 
+  * In Cuba, peaceful assembly and freedom of speech are not protected rights.  
+
+
+
+#####  Tourist travel
+
+  * U.S. laws and regulations do not allow travel to, from, or within Cuba for tourist activities.  
+  * The U.S. Treasury Department’s Office of Foreign Assets Control (OFAC) regulates travel to, from, and within Cuba by persons subject to U.S. jurisdiction, defined to include, among other things, all U.S. citizens or residents (wherever located). It also includes anyone in the United States, regardless of their citizenship and nationality.  
+  * Travel to Cuba without an OFAC license is _against the law_. Breaking these rules can lead to fines and criminal charges.  
+  * If you are under U.S. jurisdiction and your travel fits one of the [12 travel categories](https://www.ecfr.gov/current/title-31/subtitle-B/chapter-V/part-515/subpart-E/section-515.560) approved by a general OFAC license, you do not need to apply for a specific OFAC license for travel. The Department of State Travel Advisory remains at Level 3 – Reconsider Travel.  
+
+
+
+#####  Non-tourist travel
+
+  * For non-tourist travel not covered by a general license, if you are under U.S. jurisdiction, you must seek a specific license from OFAC to authorize your travel. The Department of State Travel Advisory remains at Level 3 – Reconsider Travel. 
+  * For travel questions, check [31 C.F.R. 515.560](https://www.ecfr.gov/current/title-31/subtitle-B/chapter-V/part-515/subpart-E/section-515.560) and [OFAC’s Frequently Asked Questions](https://ofac.treasury.gov/sanctions-programs-and-country-information/cuba-sanctions). 
+
+
+
+#####  Unreliable electric power
+
+  * Cuba’s national electrical grid is increasingly unstable.  
+  * Power outages happen every day across the country, including in Havana. These outages can be planned or unexpected and can last a long time.  
+  * When the power goes out, you may lose water, lights, refrigeration, and phone and internet service.  
+
+
 

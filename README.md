@@ -1,6 +1,6 @@
 # 🌍 US State Department Travel Advisories Archive
 
-**Last Updated:** 2026-12-28 18:19 UTC
+**Last Updated:** 2026-12-29 16:04 UTC
 **Total Countries Tracked:** 218
 
 This repository automatically archives travel advisories from the [US State Department](https://travel.state.gov/).
@@ -99,7 +99,7 @@ Click on a country to view the full archived text of the advisory.
 | **Zambia** | Mon, 31 Jul 2023 | [📄 View Advisory](advisories/zambia.md) |
 
 ## 🟡 Level 2: Exercise Increased Caution
-*Total: 84 countries*
+*Total: 83 countries*
 
 | Country | Date Issued | Local Archive |
 | :--- | :--- | :--- |
@@ -123,7 +123,6 @@ Click on a country to view the full archived text of the advisory.
 | **China** | Mon, 19 Oct 2026 | [📄 View Advisory](advisories/china.md) |
 | **Comoros** | Mon, 12 Jan 2026 | [📄 View Advisory](advisories/comoros.md) |
 | **Costa Rica** | Thu, 02 Apr 2026 | [📄 View Advisory](advisories/costa_rica.md) |
-| **Cuba** | Wed, 07 May 2025 | [📄 View Advisory](advisories/cuba.md) |
 | **Côte d’Ivoire** | Wed, 18 Feb 2026 | [📄 View Advisory](advisories/cte_divoire.md) |
 | **Denmark** | Mon, 23 Nov 2026 | [📄 View Advisory](advisories/denmark.md) |
 | **Djibouti** | Tue, 01 Dec 2026 | [📄 View Advisory](advisories/djibouti.md) |
@@ -189,7 +188,7 @@ Click on a country to view the full archived text of the advisory.
 | **Zimbabwe** | Tue, 01 Dec 2026 | [📄 View Advisory](advisories/zimbabwe.md) |
 
 ## 🟠 Level 3: Reconsider Travel
-*Total: 26 countries*
+*Total: 27 countries*
 
 | Country | Date Issued | Local Archive |
 | :--- | :--- | :--- |
@@ -197,6 +196,7 @@ Click on a country to view the full archived text of the advisory.
 | **Bahrain** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/bahrain.md) |
 | **Burundi** | Tue, 29 Apr 2025 | [📄 View Advisory](advisories/burundi.md) |
 | **Colombia** | Tue, 31 Mar 2026 | [📄 View Advisory](advisories/colombia.md) |
+| **Cuba** | Mon, 28 Dec 2026 | [📄 View Advisory](advisories/cuba.md) |
 | **Ethiopia** | Thu, 27 Aug 2026 | [📄 View Advisory](advisories/ethiopia.md) |
 | **Guatemala** | Tue, 01 Dec 2026 | [📄 View Advisory](advisories/guatemala.md) |
 | **Guinea** | Thu, 11 Dec 2025 | [📄 View Advisory](advisories/guinea.md) |

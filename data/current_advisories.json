@@ -1,5 +1,13 @@
 [
   {
+    "country": "Cuba",
+    "level": 3,
+    "full_title": "Cuba - Level 3: Reconsider Travel",
+    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cub.html",
+    "filename_base": "cuba",
+    "date": "Mon, 28 Dec 2026"
+  },
+  {
     "country": "United Arab Emirates",
     "level": 3,
     "full_title": "United Arab Emirates - Level 3: Reconsider Travel",
@@ -1614,14 +1622,6 @@
     "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.deu.html",
     "filename_base": "germany",
     "date": "Tue, 13 May 2025"
-  },
-  {
-    "country": "Cuba",
-    "level": 2,
-    "full_title": "Cuba - Level 2: Exercise Increased Caution",
-    "remote_link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cub.html",
-    "filename_base": "cuba",
-    "date": "Wed, 07 May 2025"
   },
   {
     "country": "Burundi",
