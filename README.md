@@ -1,6 +1,6 @@
 # 🌍 US State Department Travel Advisories Archive
 
-**Last Updated:** 2027-01-01 16:13 UTC
+**Last Updated:** 2027-01-02 14:57 UTC
 **Total Countries Tracked:** 218
 
 This repository automatically archives travel advisories from the [US State Department](https://travel.state.gov/).
@@ -188,12 +188,11 @@ Click on a country to view the full archived text of the advisory.
 | **Zimbabwe** | Tue, 01 Dec 2026 | [📄 View Advisory](advisories/zimbabwe.md) |
 
 ## 🟠 Level 3: Reconsider Travel
-*Total: 27 countries*
+*Total: 20 countries*
 
 | Country | Date Issued | Local Archive |
 | :--- | :--- | :--- |
 | **Azerbaijan** | Tue, 28 Apr 2026 | [📄 View Advisory](advisories/azerbaijan.md) |
-| **Bahrain** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/bahrain.md) |
 | **Burundi** | Tue, 29 Apr 2025 | [📄 View Advisory](advisories/burundi.md) |
 | **Colombia** | Tue, 31 Mar 2026 | [📄 View Advisory](advisories/colombia.md) |
 | **Cuba** | Mon, 28 Dec 2026 | [📄 View Advisory](advisories/cuba.md) |
@@ -203,29 +202,24 @@ Click on a country to view the full archived text of the advisory.
 | **Guyana** | Wed, 26 Aug 2026 | [📄 View Advisory](advisories/guyana.md) |
 | **Honduras** | Tue, 25 Aug 2026 | [📄 View Advisory](advisories/honduras.md) |
 | **Israel** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/israel.md) |
-| **Jordan** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/jordan.md) |
 | **Kenya** | Mon, 19 Oct 2026 | [📄 View Advisory](advisories/kenya.md) |
-| **Kuwait** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/kuwait.md) |
 | **Macau** | Fri, 04 Sep 2026 | [📄 View Advisory](advisories/macau.md) |
 | **Mauritania** | Tue, 18 Aug 2026 | [📄 View Advisory](advisories/mauritania.md) |
 | **Nicaragua** | Thu, 14 May 2026 | [📄 View Advisory](advisories/nicaragua.md) |
 | **Nigeria** | Fri, 12 Jun 2026 | [📄 View Advisory](advisories/nigeria.md) |
-| **Oman** | Fri, 11 Dec 2026 | [📄 View Advisory](advisories/oman.md) |
 | **Pakistan** | Tue, 16 Jun 2026 | [📄 View Advisory](advisories/pakistan.md) |
 | **Papua New Guinea** | Tue, 29 Apr 2025 | [📄 View Advisory](advisories/papua_new_guinea.md) |
-| **Qatar** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/qatar.md) |
 | **Rwanda** | Thu, 04 Jun 2026 | [📄 View Advisory](advisories/rwanda.md) |
-| **Saudi Arabia** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/saudi_arabia.md) |
 | **The West Bank** | Wed, 26 Aug 2026 | [📄 View Advisory](advisories/the_west_bank.md) |
-| **United Arab Emirates** | Mon, 21 Dec 2026 | [📄 View Advisory](advisories/united_arab_emirates.md) |
 | **Venezuela** | Sat, 27 Jun 2026 | [📄 View Advisory](advisories/venezuela.md) |
 
 ## 🔴 Level 4: Do Not Travel
-*Total: 24 countries*
+*Total: 31 countries*
 
 | Country | Date Issued | Local Archive |
 | :--- | :--- | :--- |
 | **Afghanistan** | Tue, 24 Nov 2026 | [📄 View Advisory](advisories/afghanistan.md) |
+| **Bahrain** | Fri, 01 Jan 2027 | [📄 View Advisory](advisories/bahrain.md) |
 | **Belarus** | Mon, 29 Dec 2025 | [📄 View Advisory](advisories/belarus.md) |
 | **Burkina Faso** | Mon, 04 May 2026 | [📄 View Advisory](advisories/burkina_faso.md) |
 | **Burma** | Fri, 08 May 2026 | [📄 View Advisory](advisories/burma.md) |
@@ -236,18 +230,24 @@ Click on a country to view the full archived text of the advisory.
 | **Haiti** | Tue, 01 Dec 2026 | [📄 View Advisory](advisories/haiti.md) |
 | **Iran** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/iran.md) |
 | **Iraq** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/iraq.md) |
+| **Jordan** | Fri, 01 Jan 2027 | [📄 View Advisory](advisories/jordan.md) |
+| **Kuwait** | Fri, 01 Jan 2027 | [📄 View Advisory](advisories/kuwait.md) |
 | **Lebanon** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/lebanon.md) |
 | **Libya** | Mon, 31 Aug 2026 | [📄 View Advisory](advisories/libya.md) |
 | **Mali** | Mon, 08 Jun 2026 | [📄 View Advisory](advisories/mali.md) |
 | **Niger** | Thu, 09 Jul 2026 | [📄 View Advisory](advisories/niger.md) |
 | **North Korea** | Tue, 29 Apr 2025 | [📄 View Advisory](advisories/north_korea.md) |
+| **Oman** | Fri, 01 Jan 2027 | [📄 View Advisory](advisories/oman.md) |
+| **Qatar** | Fri, 01 Jan 2027 | [📄 View Advisory](advisories/qatar.md) |
 | **Russia** | Mon, 29 Dec 2025 | [📄 View Advisory](advisories/russia.md) |
+| **Saudi Arabia** | Fri, 01 Jan 2027 | [📄 View Advisory](advisories/saudi_arabia.md) |
 | **Somalia** | Thu, 21 May 2026 | [📄 View Advisory](advisories/somalia.md) |
 | **South Sudan** | Sun, 17 May 2026 | [📄 View Advisory](advisories/south_sudan.md) |
 | **Sudan** | Fri, 15 May 2026 | [📄 View Advisory](advisories/sudan.md) |
 | **Syria** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/syria.md) |
 | **Uganda** | Thu, 04 Jun 2026 | [📄 View Advisory](advisories/uganda.md) |
 | **Ukraine** | Fri, 28 Aug 2026 | [📄 View Advisory](advisories/ukraine.md) |
+| **United Arab Emirates** | Fri, 01 Jan 2027 | [📄 View Advisory](advisories/united_arab_emirates.md) |
 | **Yemen** | Fri, 23 Oct 2026 | [📄 View Advisory](advisories/yemen.md) |
 
 ---

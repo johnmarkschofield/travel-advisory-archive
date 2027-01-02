@@ -1,12 +1,12 @@
 # United Arab Emirates
 
-**Level 3 Advisory**
-**Date:** Mon, 21 Dec 2026
+**Level 4 Advisory**
+**Date:** Fri, 01 Jan 2027
 **Source:** [State.gov Link](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html)
 
 ---
 
-Reconsider travel
+Do not travel
 
 to the **United Arab Emirates** due to **terrorism** and **armed conflict**. 
 
@@ -16,13 +16,13 @@ Due to safety risks, U.S. government employees need special authorization to tra
 
 ##### **Armed conflict**
 
-Iranian-supported Houthis have engaged in hostilities against Saudi Arabia, including attacks on civilian airports and other critical infrastructure resulting in civilian casualties and severe travel disruptions. The hostilities have the potential to escalate rapidly.
+Americans in the Middle East should exercise heightened vigilance due to the increased threat of armed attacks by Iranian-supported Houthis and Iranian efforts to target U.S. government officials and facilities in the region.  Be aware of potential alerts, flight cancellations, airspace closures, and travel disruptions.
 
-Americans in the Middle East should exercise heightened vigilance due to the increased threat of armed attacks by Iran-supported Houthis and Iranian efforts to target U.S. government officials and facilities in the region. Be aware of potential alerts, flight cancellations, airspace closures, and travel disruptions.
+Iran has launched attacks impacting U.S. assets in both Bahrain and Kuwait, and Iranian-supported Houthis have engaged in hostilities against Saudi Arabia, including attacks on civilian airports and other critical infrastructure resulting in civilian casualties and severe travel disruptions. _The hostilities have the potential to escalate rapidly._
 
-Americans traveling to or from the Middle East should monitor information about airport and airline operations and develop contingency plans in advance.
+Americans traveling to or from the Middle East should monitor information about airport and airline operations and develop contingency plans in advance. 
 
-Iran, the Houthis, and other groups supportive of Iran may target U.S. interests overseas or at locations associated with the United States and Americans throughout the world, including U.S. businesses and other institutions.  
+Iran, the Houthis, and other groups supportive of Iran may target U.S. interests overseas or at locations associated with the United States and Americans throughout the world, including U.S. businesses and other institutions.**    **
 
 ##### **Terrorism**
 

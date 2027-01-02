@@ -1,12 +1,12 @@
 # Oman
 
-**Level 3 Advisory**
-**Date:** Fri, 11 Dec 2026
+**Level 4 Advisory**
+**Date:** Fri, 01 Jan 2027
 **Source:** [State.gov Link](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html)
 
 ---
 
-Reconsider travel
+Do not travel
 
 to **Oman** due to **risk of armed conflict** and **terrorism**. Some areas have increased risk. Read the entire Travel Advisory
 
@@ -21,9 +21,9 @@ Due to safety risks, U.S. government employees need special authorization to tra
 
 **Armed conflict**
 
-Iran has launched attacks targeting U.S. assets in both Bahrain and Kuwait, and Iranian-supported Houthis have engaged in hostilities against Saudi Arabia, including attacks on civilian airports and other critical infrastructure resulting in civilian casualties and severe travel disruptions. The hostilities have the potential to escalate rapidly. 
+Americans in the Middle East should exercise heightened vigilance due to the increased threat of armed attacks by Iranian-supported Houthis and Iranian efforts to target U.S. government officials and facilities in the region. Be aware of potential alerts, flight cancellations, airspace closures, and travel disruptions.
 
- Americans in the Middle East should exercise heightened vigilance due to the increased threat of armed attacks by Iranian-supported Houthis and Iranian efforts to target U.S. government officials and facilities in the region. Be aware of potential alerts, flight cancellations, airspace closures, and travel disruptions.
+Iran has launched attacks impacting U.S. assets in both Bahrain and Kuwait, and Iranian-supported Houthis have engaged in hostilities against Saudi Arabia, including attacks on civilian airports and other critical infrastructure resulting in civilian casualties and severe travel disruptions. _The hostilities have the potential to escalate rapidly._
 
 Americans traveling to or from the Middle East should monitor information about airport and airline operations and develop contingency plans in advance. 
 
@@ -31,9 +31,9 @@ Iran, the Houthis, and other groups supportive of Iran may target U.S. interests
 
 **Terrorism**
 
-There is risk of terrorist violence, including terrorist attacks in Oman.  Visit the U.S. Department of State’s [country reports on terrorism](https://www.state.gov/country-reports-on-terrorism/) to learn more.
+There is risk of terrorist violence, including terrorist attacks in Oman. Visit the U.S. Department of State’s [country reports on terrorism](https://www.state.gov/country-reports-on-terrorism/) to learn more.
 
-Terrorism is a concern in Oman.  Attacks can occur with little or no warning, especially around holidays.  They can involve knives, firearms, and vehicles.
+Terrorism is a concern in Oman. Attacks can occur with little or no warning, especially around holidays. They can involve knives, firearms, and vehicles.
 
 Potential targets include:
 
@@ -50,12 +50,5 @@ Potential targets include:
 
 **Aviation safety**
 
-The Federal Aviation Administration (FAA) issued an ongoing Special Federal Aviation Regulation and Notice to Airmen (NOTAM).  This is due to risks to civil aviation operating within or nearby Yemen.  For more information Americans should consult the [Federal Aviation Administration’s Prohibitions, Restrictions and Notices](https://www.faa.gov/air_traffic/publications/us_restrictions).
-
-**Do not travel** to:
-
-  * The Yemen border area due to **terrorism** and **armed conflict**.
-  * Duqm city or Musandam province due to **safety risks**.
-
-
+The Federal Aviation Administration (FAA) issued an ongoing Special Federal Aviation Regulation and Notice to Airmen (NOTAM). This is due to risks to civil aviation operating within or nearby Yemen. For more information Americans should consult the [Federal Aviation Administration’s Prohibitions, Restrictions and Notices](https://www.faa.gov/air_traffic/publications/us_restrictions)
 

@@ -1,26 +1,34 @@
 # Bahrain
 
-**Level 3 Advisory**
-**Date:** Fri, 23 Oct 2026
+**Level 4 Advisory**
+**Date:** Fri, 01 Jan 2027
 **Source:** [State.gov Link](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bhr.html)
 
 ---
 
-Reconsider travel
+Do not travel
 
 to **Bahrain** due to **terrorism** and **armed conflict**.
 
-**U.S. government employee travel restrictions  **
+There is an increased risk of drone and missile targeting of American interests by Iran and the Iranian-supported Houthis.  Civilian infrastructure and transportation hubs could be targeted. Additional staffing posture adjustments and movement restrictions may be imposed on U.S. personnel under Chief of Mission security responsibility due to evolving security issues.
 
-Due to safety risks, U.S. government employees need special authorization to travel to Bahrain.  Additional staffing posture adjustments may be imposed on U.S. personnel under Chief of Mission security responsibility due to evolving security issues.__
+**U.S. government employee travel restrictions**
+
+Due to safety risks, U.S. government employees need special authorization to travel to Bahrain. Additional staffing posture adjustments may be imposed on U.S. personnel under Chief of Mission security responsibility due to evolving security issues.__
 
 **Armed Conflict**
 
-Iranian-supported Houthis have engaged in hostilities against Saudi Arabia, including attacks on civilian airports and other critical infrastructure resulting in civilian casualties and severe travel disruptions. The hostilities have the potential to escalate rapidly beyond that immediate area.
+Americans in the Middle East should exercise heightened vigilance due to the increased threat of armed attacks by Iranian-supported Houthis and Iranian efforts to target U.S. government officials and facilities in the region.  Be aware of potential alerts, flight cancellations, airspace closures, and travel disruptions.
+
+Iran has launched attacks impacting U.S. assets in both Bahrain and Kuwait, and Iranian-supported Houthis have engaged in hostilities against Saudi Arabia, including attacks on civilian airports and other critical infrastructure resulting in civilian casualties and severe travel disruptions.  _The hostilities have the potential to escalate rapidly._
+
+Americans traveling to or from the Middle East should monitor information about airport and airline operations and develop contingency plans in advance. 
+
+Iran, the Houthis, and other groups supportive of Iran may target U.S. interests overseas or at locations associated with the United States and Americans throughout the world, including U.S. businesses and other institutions.    
 
 **Terrorism**
 
-There is a risk of terrorist violence, including terrorist attacks and other activity in Bahrain. Visit the U.S. Department of State’s [country reports on terrorism](https://www.state.gov/country-reports-on-terrorism/) to learn more.  
+There is a risk of terrorist violence, including terrorist attacks and other activity, in Bahrain.  Visit the U.S. Department of State’s [country reports on terrorism](https://www.state.gov/country-reports-on-terrorism/) to learn more.  
 
 Terrorist groups continue plotting possible attacks in Bahrain.  Terrorists may attack with little or no warning.  Targets may include tourist sites, transportation hubs, markets, shopping malls, and religious sites as well as government and military facilities.
 
